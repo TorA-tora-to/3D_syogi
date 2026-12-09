@@ -9,6 +9,7 @@ We use serial communication between hardware and software.The infomation which i
 and to influence the graphic by Unity.
 <p align=center>
   <img width="680" height="404" alt="画像" src="https://github.com/user-attachments/assets/fb14c196-818f-48e0-8f64-d19dbb050368" />
+  <img width="680" height="510" alt="Image" src="https://github.com/user-attachments/assets/15fef266-f157-4b85-957b-69cdaa12733a" />
 </p>
 
 # The technology of hardware 

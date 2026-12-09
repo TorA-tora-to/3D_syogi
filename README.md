@@ -10,6 +10,7 @@ and to influence the graphic by Unity.
 <p align=center>
   <img width="680" height="404" alt="画像" src="https://github.com/user-attachments/assets/fb14c196-818f-48e0-8f64-d19dbb050368" />
 </p>
+
 # The technology of hardware 
 The way of ditecting peice of syogi,we use hole sensor "AH49HZ3-G1".[2] if magnet is into the peises of syogi,
 we can measure the Magnetic flux density of the magnet by the hall sensor.Also if Vary the magnetic flux density for each piece,

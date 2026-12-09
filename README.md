@@ -1,15 +1,3 @@
-# 3D将棋_holesensor_ver.5.0
-3D将棋_project
-対応ハードウェア制御:3Dver.5.0 8/6現在
-ハードウェア制御部
-x,y方向はセンサに供給するVccとGNDのON,OFFを切り替える。
-リニアホールセンサx747:https://www.marutsu.co.jp/GoodsDetail.jsp?q=AH49HZ3-G1%20Diodes%20Incorporated&salesGoodsCode=46304099&shopNo=3
-マイコンボード:https://www.marutsu.co.jp/pc/i/41434008/
-基板間固定金具:https://www.hirosugi-net.co.jp/shop/c/c1011/
-電源平滑キャパシタ:https://akizukidenshi.com/catalog/g/g108294/
-7セグ:https://akizukidenshi.com/catalog/g/g104114/
-その他:https://akizukidenshi.com/catalog/cart/cart.aspx
-
 # What is "3Dsyogi"
 
 We made "3D syogi" on either software and hardware.In recent years,There are alot of 3D board games.

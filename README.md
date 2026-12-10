@@ -29,3 +29,9 @@ this sensor is type of linear sensor so the data witch output is analog.
 Also if this sensor into positive direction magnetic field,it output more than threshold.And it's also into negative direction magnetic field,it'll output less then threshold.
 threshold of this sensor is senter voltage between from GND to Vcc.
 In tis project,it applyed voltage to Vcc 5V and to GND 0V. So, the threshold voltage will be 2.5V.
+
+# Other
+
+<p align=center>
+  
+</p>

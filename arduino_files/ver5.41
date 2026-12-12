@@ -240,7 +240,7 @@ void loop() {
           }
           else
           {
-            Serial.printf("M,%d,%d,%d,変化なし\n",x,y,mdata);
+            Serial.printf("M,%d,%d,%d,変化なし,%d\n",turn,x,y,mdata);
           }
           step=2;
         }   

@@ -31,7 +31,5 @@ threshold of this sensor is senter voltage between from GND to Vcc.
 In tis project,it applyed voltage to Vcc 5V and to GND 0V. So, the threshold voltage will be 2.5V.
 
 # Other
-
-<p align=center>
-  
-</p>
+<img width="177" height="186" alt="IMG_6144" src="https://github.com/user-attachments/assets/04c8b4db-83b4-4373-9150-0a3b0b0203a1" />
+If you want to understand the detail of software,Please scan this QRcode.

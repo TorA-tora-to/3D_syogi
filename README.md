@@ -1,7 +1,7 @@
 # What is "3Dsyogi"
 
 We made "3D syogi" on either software and hardware.In recent years,There are alot of 3D board games.
-for example 3Dches,3Dothello,and so on.But, We couldn't find "3D syogi",so I decide to mede "3Dsyogi".
+for example 3Dches,3Dothello,and so on.But, We couldn't find "3D syogi",so we decide to mede "3Dsyogi".
 The software, 3Dgraphic is made by "Unity".
 The hardware, electric circuit is designed on "KICAD".We use "ESP32-S3-DevKitC-1-N8R8 ESP32-S3-WROOM-1" [1]
 to control the circuit and to get and send infometion of sensors.Also we write program of control ESP32 by Alduino language.

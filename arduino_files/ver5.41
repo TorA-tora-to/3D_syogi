@@ -138,32 +138,39 @@ void setup() {
 
   delay(1000);
 
-  Serial.println("T,");
-  Serial.println("T,手番を10秒以内にDIPスイッチ0で設定してください。");
-  Serial.println("T,TOP側が先手の場合スイッチをONにしてください");
+  Serial.println("");
+  Serial.println("Please set the turn duration to within 10 seconds using DIP switch 0.");
+  //Serial.println("T,手番を10秒以内にDIPスイッチ0で設定してください。");
+  Serial.println("If the TOP side is to go first, please turn the switch ON.");
+  //Serial.println("T,TOP側が先手の場合スイッチをONにしてください");
   delay(500);
   for(x=10;x>0;x--)
   {
-    Serial.print("残り");
+    /*Serial.print("残り");
     Serial.print(x);
-    Serial.println("秒");
+    Serial.println("秒");*/
+    Serial.print(x);
+    Serial.println("seconds remaining");
     delay(1000);
   }
 
   if(MCP3.read1(0)==HIGH)//TOP側が先手番
   {
-    Serial.println("T,TOP側が先手、マイコン側が後手です");
+    //Serial.println("T,TOP側が先手、マイコン側が後手です");
+    Serial.println("The TOP side moves first, and the microcontroller side moves second.");
     const bool teban = 1;
   }
   else//TOP側が後手番
   {
-    Serial.println("T,マイコン側が先手、TOP側が後手です");
+    //Serial.println("T,マイコン側が先手、TOP側が後手です");
+    Serial.println("The microcontroller side moves first, and the TOP side moves second.");
     const bool teban = 0;
   }
 
   while(digitalRead(7)==HIGH)
   {
-    Serial.println("T,手番スイッチを切り替えて下さい");
+    //Serial.println("T,手番スイッチを切り替えて下さい");
+    Serial.println("Please turn the switch");
     delay(500);
   } 
   turn=0;
@@ -189,12 +196,14 @@ void loop() {
     if(turn%2==0)
     {
       sLED.writeBCD(1);
-      Serial.println("T,先手");
+      //Serial.println("T,先手");
+      Serial.println("First player's turn");
     }
     else
     {
       sLED.writeBCD(2);
-      Serial.println("T,後手");
+      //Serial.println("T,後手");
+      Serial.println("Second player's turn");
     }
     ttime=millis();
     step=0;
@@ -240,7 +249,7 @@ void loop() {
           }
           else
           {
-            Serial.printf("M,%d,%d,%d,変化なし,%d\n",turn,x,y,mdata);
+            Serial.printf("M,%d,%d,%d,nochange,%d\n",turn,x,y,mdata);
           }
           step=2;
         }   
@@ -318,7 +327,7 @@ void loop() {
           }
           else
           {
-            Serial.printf("M,%d,%d,%d,変化なし\n",turn,x,y+9);
+            Serial.printf("M,%d,%d,%d,nochange\n",turn,x,y+9);
           }
           if(mochigoma[1][x][y]!=mochigoma_buckup[1][x][y])
           {
@@ -326,7 +335,7 @@ void loop() {
           }
           else
           {
-            Serial.printf("M,%d,%d,%d,変化なし\n",turn,x,y+12);
+            Serial.printf("M,%d,%d,%d,nochange\n",turn,x,y+12);
           }
           step=2;
         }
